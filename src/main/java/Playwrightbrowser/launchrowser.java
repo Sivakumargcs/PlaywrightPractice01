@@ -24,7 +24,7 @@ public class launchrowser {
 		
 				
 		Playwright playwright=Playwright.create();
-		Browser browser=playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false).setArgs(Arrays.asList("--start-maximized")));
+		Browser browser=playwright.firefox().launch(new BrowserType.LaunchOptions().setHeadless(false).setArgs(Arrays.asList("--start-maximized")));
 		BrowserContext context=browser.newContext(new Browser.NewContextOptions().setViewportSize(null));
 				Page page=context.newPage();
 		
