@@ -17,7 +17,7 @@ public class frameTest {
 	public static void main(String[] args) {
 
 		Playwright playwright=Playwright.create();
-		Browser browser=playwright.chromium().launch
+		Browser browser=playwright.firefox().launch
 				(new BrowserType.LaunchOptions()
 				.setHeadless(false).setArgs(Arrays.asList("--start-maximized")));
 		BrowserContext context=browser.newContext(new Browser.NewContextOptions().setViewportSize(null));
